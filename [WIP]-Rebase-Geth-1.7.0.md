@@ -1,12 +1,11 @@
-****Branch****: [status/1.6.7-stable](https://github.com/status-im/go-ethereum/tree/status/1.6.7-stable)
+****Branch****: [status/1.7.0-stable](https://github.com/status-im/go-ethereum/tree/status/1.7.0-stable)
 
 ### List of commits
 
 ****Commit status values****:
-- required -- commit is still required
-- obsolete -- commit is included but not required anymore
-- port-to-status -- functionality portable to status-go
-- removed -- commit is no longer included
+- ✅ - commited
+- ❌ - not needed
+- ⚠️ - to investigate
 
 |SHA|Comment|Status|Comments|
 |---|-------|------|--------|
