@@ -9,7 +9,7 @@
 
 |SHA|Comment|Status|Comments|
 |---|-------|------|--------|
-|[5f08767](https://github.com/status-im/go-ethereum/commit/5f0876740653a64f6dbfcdf75ae4c66de8f84f2d)|whisper v2; key management methods; WhisperEnabled flag|⚠️|unused? can't find `InjectIdentity` being used anywhere|
+|[5f08767](https://github.com/status-im/go-ethereum/commit/5f0876740653a64f6dbfcdf75ae4c66de8f84f2d)|whisper v2; key management methods; WhisperEnabled flag|❌|we support Whisper V5 only|
 |[e976b1e](https://github.com/status-im/go-ethereum/commit/e976b1e007821a7de5cd99d02c778f57d16ccbaf)|accounts: support for extended/HD Keys|✅|`ImportExtendedKey` found in status-go|
 |[b939a56](https://github.com/status-im/go-ethereum/commit/b939a561e547c6815d302ade11812c069f3e3cbb)|internal, eth, les: StatusBackend introduced|✅|most of the code is not used as we removed the transaction queue|
 |[6a653d5](https://github.com/status-im/go-ethereum/commit/6a653d5bab42abf2ab941bed9945e898ecc2b8ac)|light: fix txpool signer|❌|not needed, it's fixed in upstream|
