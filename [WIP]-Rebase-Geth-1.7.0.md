@@ -14,7 +14,7 @@
 |[e976b1e](https://github.com/status-im/go-ethereum/commit/e976b1e007821a7de5cd99d02c778f57d16ccbaf)|accounts: support for extended/HD Keys|`ImportExtendedKey` found in status-go|
 |[b939a56](https://github.com/status-im/go-ethereum/commit/b939a561e547c6815d302ade11812c069f3e3cbb)|internal, eth, les: StatusBackend introduced|most of the code is not used as we removed the transaction queue|
 |[6a653d5](https://github.com/status-im/go-ethereum/commit/6a653d5bab42abf2ab941bed9945e898ecc2b8ac)|light: fix txpool signer|not needed, it's fixed in upstream|
-|[f8e4d3a](https://github.com/status-im/go-ethereum/commit/f8e4d3a994c9ebaa5dd655701eeb7786048591f4)|swarm: fixes to run swarm w/i Status node|???|
+|[f8e4d3a](https://github.com/status-im/go-ethereum/commit/f8e4d3a994c9ebaa5dd655701eeb7786048591f4)|swarm: fixes to run swarm w/i Status node|unneeded|
 |[454faf1](https://github.com/status-im/go-ethereum/commit/454faf1afe4c5d8f1be7adcf1a87aca299957d5c)|whisper: ver.5 adapted for status-go|might be already adapted|
 |[33c54bf](https://github.com/status-im/go-ethereum/commit/33c54bf6467716749cf89f82b0aa3038bbf60ccf)|status: better in-code documentation|required but be careful as some methods in StatusBackend does not exist anymore|
 |[c7eb4dd](https://github.com/status-im/go-ethereum/commit/c7eb4ddff7b27968d7c75af1c3f09d2db6ab0e54)|build, containers: geth, swarm, wnode|may be required|
