@@ -25,6 +25,6 @@
 |[7b9e516](https://github.com/status-im/go-ethereum/commit/7b9e51673392cb3f371a97732ec5d21917957ef5)|containers: geth:dev updated to 0.9.7|needed|
 |[fa1a75a](https://github.com/status-im/go-ethereum/commit/fa1a75a2d66f2445d463f04a450f2bd0a0c29585)|les: WriteTrustedCht method exposed|needed|
 |[0c9fcd1](https://github.com/status-im/go-ethereum/commit/0c9fcd136a853cfa7f97ad98b29f529af8468356)|txqueue: fix deadlock on enqueue|outdated, not needed|
-|[1c06c68](https://github.com/status-im/go-ethereum/commit/1c06c68933cf23c8226d0cf5650a9b97ff3c03c6)|node: expose in-proc server (for CallRPC)|???|
+|[1c06c68](https://github.com/status-im/go-ethereum/commit/1c06c68933cf23c8226d0cf5650a9b97ff3c03c6)|node: expose in-proc server (for CallRPC)|not needed|
 |[f533a48](https://github.com/status-im/go-ethereum/commit/f533a488e42fecc85b6b48b1cc56ce502ff9792a)|txqueue: make sure that panics are logged|not needed|
 |[80fcb22](https://github.com/status-im/go-ethereum/commit/80fcb222a213a33869ebbfdb8585c086fc0e8ccf)|rebase: fixes after rebasing 1.6.7|not needed|
