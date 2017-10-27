@@ -9,6 +9,7 @@
 
 |SHA|Comment|Status|Comments|
 |---|-------|------|--------|
+|[82b369136](https://github.com/status-im/go-ethereum/commit/82b369136bd4ba66c2a550244db5521d79ffe006)| whisper v5; Add DeliveryServer|✅|Allows tracking of message delivery state
 |[5f08767](https://github.com/status-im/go-ethereum/commit/5f0876740653a64f6dbfcdf75ae4c66de8f84f2d)|whisper v2; key management methods; WhisperEnabled flag|❌|skipped as we support Whisper V5 only|
 |[e976b1e](https://github.com/status-im/go-ethereum/commit/e976b1e007821a7de5cd99d02c778f57d16ccbaf)|accounts: support for extended/HD Keys|✅|`ImportExtendedKey` found in status-go|
 |[b939a56](https://github.com/status-im/go-ethereum/commit/b939a561e547c6815d302ade11812c069f3e3cbb)|internal, eth, les: StatusBackend introduced|✅|most of the code is not needed as we removed the transaction queue|
