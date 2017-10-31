@@ -29,3 +29,4 @@
 |[80fcb22](https://github.com/status-im/go-ethereum/commit/80fcb222a213a33869ebbfdb8585c086fc0e8ccf)|rebase: fixes after rebasing 1.6.7|❌|not needed|
 |[82b369136](https://github.com/status-im/go-ethereum/commit/82b369136bd4ba66c2a550244db5521d79ffe006)| whisper v5; Add DeliveryServer|✅|Allows tracking of message delivery state
 |[198930](https://github.com/status-im/go-ethereum/commit/198930dbcf98370ab5ded87088579817ebd7ca06)| whisper v5; Fixed logic issue with delivery message method|✅|Fixes `traceDelivery` method bug
+|[05ba0b](https://github.com/status-im/go-ethereum/commit/05ba0b314e0e11bc6339087798cb5cbe13ba618c)| whisper v5; Add timestamp to MessateState|✅|Adds timestamps for message delivery notifications
