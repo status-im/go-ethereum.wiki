@@ -28,3 +28,4 @@
 |[f533a48](https://github.com/status-im/go-ethereum/commit/f533a488e42fecc85b6b48b1cc56ce502ff9792a)|txqueue: make sure that panics are logged|❌|not needed|
 |[80fcb22](https://github.com/status-im/go-ethereum/commit/80fcb222a213a33869ebbfdb8585c086fc0e8ccf)|rebase: fixes after rebasing 1.6.7|❌|not needed|
 |[82b369136](https://github.com/status-im/go-ethereum/commit/82b369136bd4ba66c2a550244db5521d79ffe006)| whisper v5; Add DeliveryServer|✅|Allows tracking of message delivery state
+|[198930](https://github.com/status-im/go-ethereum/commit/198930dbcf98370ab5ded87088579817ebd7ca06)| whisper v5; Fixed logic issue with delivery message method|✅|Fixes `traceDelivery` method bug
